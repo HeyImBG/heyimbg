@@ -4,3 +4,15 @@
 - 📫 How to reach me: beratgl2004@gmail.com
 - 😄 Pronouns: He/him
 - ⚡ Fun fact: I was editing CSS files without any knowledge about coding but somehow they were still working.
+
+## 🛠️ Open source contributions
+
+Merged pull requests to AI agent and MCP tooling projects:
+
+| Project | Pull request | Merged |
+|---|---|---|
+| [happier-dev/happier](https://github.com/happier-dev/happier) | [#1053](https://github.com/happier-dev/happier/pull/1053) Keep links inside bold markdown clickable | Nov 2026 |
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#644](https://github.com/CopilotKit/aimock/pull/644) Refuse blank `--port`/`--host`/... CLI values | Dec 2026 |
+| [kLOsk/adloop](https://github.com/kLOsk/adloop) | [#143](https://github.com/kLOsk/adloop/pull/143) Save the Google OAuth token file owner-only (0600) | Dec 2026 |
+
+[All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests)
