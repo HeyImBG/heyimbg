@@ -15,5 +15,6 @@ Merged pull requests to AI agent and MCP tooling projects:
 | [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#644](https://github.com/CopilotKit/aimock/pull/644) Refuse blank `--port`/`--host`/... CLI values | Dec 2026 |
 | [kLOsk/adloop](https://github.com/kLOsk/adloop) | [#143](https://github.com/kLOsk/adloop/pull/143) Save the Google OAuth token file owner-only (0600) | Dec 2026 |
 | [kLOsk/adloop](https://github.com/kLOsk/adloop) | [#144](https://github.com/kLOsk/adloop/pull/144) Validate campaign_id and date ranges before building GAQL | Dec 2026 |
+| [kLOsk/adloop](https://github.com/kLOsk/adloop) | [#149](https://github.com/kLOsk/adloop/pull/149) Read safety flags strictly and normalize the numeric limits | Dec 2026 |
 
 [All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests)
