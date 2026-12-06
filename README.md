@@ -1,13 +1,14 @@
-## Hi there 👋
+<img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 13 merged pull requests across 10 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 
-- 🏫 I’m currently studying on Cyber Security at Gebze Technical University and It's my first year in the school.
-- 📫 How to reach me: beratgul.tr@gmail.com
-- 😄 Pronouns: He/him
-- ⚡ Fun fact: I was editing CSS files without any knowledge about coding but somehow they were still working.
+<p align="center">
+  <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-13-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
+</p>
 
-## 🛠️ Open source contributions
+## Open-source contributions
 
-Merged pull requests to AI agent and MCP tooling projects:
+Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
@@ -26,3 +27,9 @@ Merged pull requests to AI agent and MCP tooling projects:
 | [happier-dev/happier](https://github.com/happier-dev/happier) | [#1053](https://github.com/happier-dev/happier/pull/1053) Keep links inside bold markdown clickable | Nov 2026 |
 
 [All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests)
+
+## Projects
+
+<a href="https://github.com/HeyImBG/cyberpunk-mac-modding"><img src="assets/project-cyberpunk.svg" width="100%" alt="cyberpunk-mac-modding: guide for porting and running Cyberpunk 2077 mods on macOS, native 2.5.0 and Heroic + GPTK. Written for humans and AI agents. Open repository."></a>
+
+<a href="https://github.com/HeyImBG/claude-haiku-prefix"><img src="assets/project-haiku.svg" width="100%" alt="claude-haiku-prefix: Claude Code mod that sends one turn straight to Haiku when the message starts with h:. Open repository."></a>
