@@ -21,5 +21,6 @@ Merged pull requests to AI agent and MCP tooling projects:
 | [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | [#519](https://github.com/datalayer/jupyter-mcp-server/pull/519) Match the list_files pattern relative to the listed path | Dec 2026 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [#626](https://github.com/chunkhound/chunkhound/pull/626) Recover native compaction swap files on Python startup | Dec 2026 |
 | [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) | [#443](https://github.com/Tiberriver256/mcp-server-azure-devops/pull/443) Allow an empty-string replace in the create_commit schema | Dec 2026 |
+| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | [#1717](https://github.com/jgravelle/jcodemunch-mcp/pull/1717) Read the head-advance diff with -z so non-ASCII paths stay indexed | Dec 2026 |
 
 [All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests)
