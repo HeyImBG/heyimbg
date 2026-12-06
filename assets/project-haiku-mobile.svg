@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="t">
+  <title id="t">claude-haiku-prefix: Claude Code mod: start a message with h: and that one turn goes straight to Haiku. The next turn returns to the session model.</title>
+  <defs><style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  </style></defs>
+  <rect width="600" height="320" rx="14" fill="#0b1015"/>
+  <rect x="0.5" y="0.5" width="599" height="319" rx="13.5" fill="none" stroke="#1f3038"/>
+  <rect x="0" y="0" width="5" height="320" rx="2" fill="#2dd4bf"/>
+  <text x="32" y="44" class="mono" font-size="14" fill="#6b8790" letter-spacing="2">02 / CLAUDE CODE MOD</text>
+  <text x="568" y="44" text-anchor="end" class="mono" font-size="14" fill="#2dd4bf">OPEN ↗</text>
+  <text x="32" y="92" class="sans" font-size="34" font-weight="800" fill="#eef5f6">claude-haiku-prefix</text>
+  <text x="32" y="132" class="sans" font-size="21" fill="#c9d6da">Claude Code mod: start a message</text>
+  <text x="32" y="162" class="sans" font-size="21" fill="#c9d6da">with h: and that one turn goes</text>
+  <text x="32" y="192" class="sans" font-size="21" fill="#c9d6da">straight to Haiku. The next turn</text>
+  <text x="32" y="222" class="sans" font-size="21" fill="#c9d6da">returns to the session model.</text>
+  <text x="32" y="268" class="mono" font-size="16" fill="#2dd4bf">TypeScript · Claude Code mod</text>
+</svg>

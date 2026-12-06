@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="t d">
+  <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 13 merged pull requests across 10 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1015"/><stop offset="1" stop-color="#0f1a1f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#16242a" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.12" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.16"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .dim{fill:#6b8790}.txt{fill:#c9d6da}.acc{fill:#2dd4bf}.warn{fill:#f5b84b}
+      .cursor{animation:blink 1.1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+    </style>
+  </defs>
+  <rect width="600" height="900" rx="16" fill="url(#bg)"/>
+  <rect width="600" height="900" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect width="600" height="900" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="599" height="899" rx="15.5" fill="none" stroke="#1f3038"/>
+
+  <circle cx="30" cy="30" r="6" fill="#ff5f57"/><circle cx="50" cy="30" r="6" fill="#febc2e"/><circle cx="70" cy="30" r="6" fill="#28c840"/>
+  <text x="570" y="35" text-anchor="end" class="mono dim" font-size="14">~/profile</text>
+  <line x1="0" y1="56" x2="600" y2="56" stroke="#1f3038"/>
+
+  <g transform="translate(452 82) scale(0.62)">
+    <path d="M90 0 L170 30 V92 C170 146 134 182 90 200 C46 182 10 146 10 92 V30 Z" fill="#0d1a1e" stroke="#2dd4bf" stroke-width="3"/>
+    <text x="90" y="116" text-anchor="middle" class="mono acc" font-size="44" font-weight="700">&lt;/&gt;</text>
+  </g>
+
+  <text x="36" y="104" class="mono" font-size="20"><tspan class="acc">$</tspan><tspan class="txt"> whoami</tspan></text>
+  <text x="34" y="176" class="sans" font-size="60" font-weight="800" fill="#eef5f6" letter-spacing="-1">Berat Gül</text>
+  <text x="36" y="226" class="mono acc" font-size="20" font-weight="600" letter-spacing="1">CYBERSECURITY STUDENT</text>
+  <text x="36" y="256" class="mono acc" font-size="20" font-weight="600" letter-spacing="1">OPEN-SOURCE CONTRIBUTOR</text>
+  <text x="36" y="306" class="sans txt" font-size="22">Gebze Technical University · first year.</text>
+  <text x="36" y="338" class="sans txt" font-size="22">I fix what breaks quietly in AI agent</text>
+  <text x="36" y="370" class="sans txt" font-size="22">frameworks and MCP servers, and send</text>
+  <text x="36" y="402" class="sans txt" font-size="22">the fix upstream with tests.</text>
+
+  <g class="mono">
+    <rect x="36" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
+    <text x="58" y="496" font-size="48" font-weight="700" class="acc">13</text>
+    <text x="58" y="526" font-size="14" class="dim" letter-spacing="1">MERGED PRS</text>
+    <rect x="308" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
+    <text x="330" y="496" font-size="48" font-weight="700" fill="#eef5f6">10</text>
+    <text x="330" y="526" font-size="14" class="dim" letter-spacing="1">UPSTREAM PROJECTS</text>
+    <rect x="36" y="562" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
+    <text x="58" y="624" font-size="48" font-weight="700" fill="#eef5f6">2</text>
+    <text x="58" y="654" font-size="14" class="dim" letter-spacing="1">LANGUAGES · PY / TS</text>
+    <rect x="308" y="562" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
+    <text x="330" y="624" font-size="48" font-weight="700" class="warn">1st</text>
+    <text x="330" y="654" font-size="14" class="dim" letter-spacing="1">YEAR · CYBER SEC</text>
+  </g>
+
+  <text x="36" y="712" class="mono dim" font-size="14" letter-spacing="2">FOCUS</text>
+  <g class="mono" font-size="17">
+    <rect x="36" y="728" width="256" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-opacity="0.6"/>
+    <text x="164" y="755" text-anchor="middle" class="acc">input validation</text>
+    <rect x="308" y="728" width="256" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-opacity="0.6"/>
+    <text x="436" y="755" text-anchor="middle" class="acc">unsafe defaults</text>
+    <rect x="36" y="782" width="256" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-opacity="0.6"/>
+    <text x="164" y="809" text-anchor="middle" class="acc">correctness bugs</text>
+    <rect x="308" y="782" width="256" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-opacity="0.6"/>
+    <text x="436" y="809" text-anchor="middle" class="acc">MCP · agent tooling</text>
+  </g>
+
+  <text x="36" y="868" class="mono" font-size="15"><tspan class="dim">find</tspan><tspan class="acc"> → </tspan><tspan class="dim">patch</tspan><tspan class="acc"> → </tspan><tspan class="dim">test</tspan><tspan class="acc"> → </tspan><tspan class="txt">upstream</tspan><tspan class="acc cursor"> ▍</tspan></text>
+  <text x="564" y="868" text-anchor="end" class="mono dim" font-size="13">Istanbul, TR</text>
+</svg>

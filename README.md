@@ -1,4 +1,7 @@
-<img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 13 merged pull requests across 10 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 13 merged pull requests across 10 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+</picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
@@ -30,6 +33,16 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 ## Projects
 
-<a href="https://github.com/HeyImBG/cyberpunk-mac-modding"><img src="assets/project-cyberpunk.svg" width="100%" alt="cyberpunk-mac-modding: guide for porting and running Cyberpunk 2077 mods on macOS, native 2.5.0 and Heroic + GPTK. Written for humans and AI agents. Open repository."></a>
+<a href="https://github.com/HeyImBG/cyberpunk-mac-modding">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/project-cyberpunk-mobile.svg">
+  <img src="assets/project-cyberpunk.svg" width="100%" alt="cyberpunk-mac-modding: guide for porting and running Cyberpunk 2077 mods on macOS, native 2.5.0 and Heroic + GPTK. Written for humans and AI agents. Open repository.">
+</picture>
+</a>
 
-<a href="https://github.com/HeyImBG/claude-haiku-prefix"><img src="assets/project-haiku.svg" width="100%" alt="claude-haiku-prefix: Claude Code mod that sends one turn straight to Haiku when the message starts with h:. Open repository."></a>
+<a href="https://github.com/HeyImBG/claude-haiku-prefix">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/project-haiku-mobile.svg">
+  <img src="assets/project-haiku.svg" width="100%" alt="claude-haiku-prefix: Claude Code mod that sends one turn straight to Haiku when the message starts with h:. Open repository.">
+</picture>
+</a>
