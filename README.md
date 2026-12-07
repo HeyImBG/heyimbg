@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 13 merged pull requests across 10 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 14 merged pull requests across 11 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-13-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-14-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -15,6 +15,7 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [redis/mcp-redis](https://github.com/redis/mcp-redis) | [#224](https://github.com/redis/mcp-redis/pull/224) Accept True/TRUE for REDIS_SSL and REDIS_CLUSTER_MODE | Dec 2026 |
 | [AVIDS2/memorix](https://github.com/AVIDS2/memorix) | [#414](https://github.com/AVIDS2/memorix/pull/414) Refuse to overwrite unparseable JSON MCP config | Dec 2026 |
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#3797](https://github.com/vstorm-co/agenticos/pull/3797) Let a deployment admin's chat delegate to a catalog agent | Dec 2026 |
 | [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | [#1717](https://github.com/jgravelle/jcodemunch-mcp/pull/1717) Read the head-advance diff with -z so non-ASCII paths stay indexed · [credited in v1.108.533](https://github.com/jgravelle/jcodemunch-mcp/releases/tag/v1.108.533) | Dec 2026 |
