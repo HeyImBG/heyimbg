@@ -31,6 +31,14 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 [All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests)
 
+## Security disclosures
+
+Vulnerabilities reported privately to maintainers, fixed upstream and credited in the release notes.
+
+| Project | Finding | Fix | Credit |
+|---|---|---|---|
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
+
 ## Projects
 
 <a href="https://github.com/HeyImBG/cyberpunk-mac-modding">
