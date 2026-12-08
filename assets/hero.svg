@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
   <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
-  <desc id="d">Cybersecurity student at Gebze Technical University. 20 merged pull requests across 13 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 21 merged pull requests across 14 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/>
@@ -52,11 +52,11 @@
   <!-- stats -->
   <g class="mono">
     <rect x="48" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="70" y="370" font-size="46" font-weight="700" class="acc">20</text>
+    <text x="70" y="370" font-size="46" font-weight="700" class="acc">21</text>
     <text x="70" y="398" font-size="12" class="dim" letter-spacing="1.5">MERGED PULL REQUESTS</text>
 
     <rect x="326" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="348" y="370" font-size="46" font-weight="700" fill="#eef5f6">13</text>
+    <text x="348" y="370" font-size="46" font-weight="700" fill="#eef5f6">14</text>
     <text x="348" y="398" font-size="12" class="dim" letter-spacing="1.5">UPSTREAM PROJECTS</text>
 
     <rect x="604" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
