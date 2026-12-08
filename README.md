@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 18 merged pull requests across 13 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 20 merged pull requests across 13 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-18-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-20-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -15,6 +15,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#64](https://github.com/datalayer/jupyter-kernel-client/pull/64) Format a float timeout in wait_for_ready errors | Dec 2026 |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | [#1153](https://github.com/happier-dev/happier/pull/1153) Make the prevent-destructive-git hook actually block in Claude Code | Dec 2026 |
 | [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | [#522](https://github.com/datalayer/jupyter-mcp-server/pull/522) Fix the Ubuntu CI jobs broken by pipx 1.19.3 (bump maintainer-tools to v1.3.0) | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#62](https://github.com/datalayer/jupyter-kernel-client/pull/62) Add wait_for_iopub to confirm the IOPub subscription | Dec 2026 |
 | [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) | [#1148](https://github.com/zereight/gitlab-mcp/pull/1148) Reject invalid GITLAB_COMMIT_FILES_PER_PAGE and GITLAB_POOL_MAX_SIZE at startup | Dec 2026 |
