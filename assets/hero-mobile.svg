@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="t d">
   <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
-  <desc id="d">Cybersecurity student at Gebze Technical University. 24 merged pull requests across 15 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 25 merged pull requests across 15 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/><stop offset="1" stop-color="#0f1a1f"/>
@@ -45,7 +45,7 @@
 
   <g class="mono">
     <rect x="36" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="58" y="496" font-size="48" font-weight="700" class="acc">24</text>
+    <text x="58" y="496" font-size="48" font-weight="700" class="acc">25</text>
     <text x="58" y="526" font-size="14" class="dim" letter-spacing="1">MERGED PRS</text>
     <rect x="308" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
     <text x="330" y="496" font-size="48" font-weight="700" fill="#eef5f6">15</text>
