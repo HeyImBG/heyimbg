@@ -13,9 +13,9 @@
 
 Merged pull requests to AI agent and MCP projects, newest first.
 
-| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#669](https://github.com/CopilotKit/aimock/pull/669) Match responseFormat fixtures on the Responses API text.format | Dec 2026 |
 | Project | Pull request | Merged |
 |---|---|---|
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#669](https://github.com/CopilotKit/aimock/pull/669) Match responseFormat fixtures on the Responses API text.format | Dec 2026 |
 | [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | [#521](https://github.com/datalayer/jupyter-mcp-server/pull/521) Wait for the IOPub subscription before execute_code sends the code | Dec 2026 |
 | [datalayer/code-sandboxes](https://github.com/datalayer/code-sandboxes) | [#60](https://github.com/datalayer/code-sandboxes/pull/60) Wait for the kernel IOPub channel before start() returns | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#64](https://github.com/datalayer/jupyter-kernel-client/pull/64) Format a float timeout in wait_for_ready errors | Dec 2026 |
