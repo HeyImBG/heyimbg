@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 22 merged pull requests across 14 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 23 merged pull requests across 14 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-22-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-23-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -13,6 +13,7 @@
 
 Merged pull requests to AI agent and MCP projects, newest first.
 
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#669](https://github.com/CopilotKit/aimock/pull/669) Match responseFormat fixtures on the Responses API text.format | Dec 2026 |
 | Project | Pull request | Merged |
 |---|---|---|
 | [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | [#521](https://github.com/datalayer/jupyter-mcp-server/pull/521) Wait for the IOPub subscription before execute_code sends the code | Dec 2026 |
