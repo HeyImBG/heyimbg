@@ -9,6 +9,14 @@
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
+## Security disclosures
+
+Vulnerabilities reported privately to maintainers, fixed upstream and credited in the release notes.
+
+| Project | Finding | Fix | Credit |
+|---|---|---|---|
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
+
 ## Open-source contributions
 
 Merged pull requests to AI agent and MCP projects, newest first.
@@ -46,14 +54,6 @@ Merged pull requests to AI agent and MCP projects, newest first.
 | [happier-dev/happier](https://github.com/happier-dev/happier) | [#1053](https://github.com/happier-dev/happier/pull/1053) Keep links inside bold markdown clickable | Nov 2026 |
 
 [All merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests)
-
-## Security disclosures
-
-Vulnerabilities reported privately to maintainers, fixed upstream and credited in the release notes.
-
-| Project | Finding | Fix | Credit |
-|---|---|---|---|
-| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
 
 ## Projects
 
