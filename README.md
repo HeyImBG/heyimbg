@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 27 merged pull requests across 15 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 29 merged pull requests across 16 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-27-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-29-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -15,6 +15,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [CoWork-OS/CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) Reject an unparseable time filter instead of widening a prune | Dec 2026 |
+| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | [#2236](https://github.com/doobidoo/mcp-memory-service/pull/2236) Backfill the semantic score for BM25-only hits in weighted fusion | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#66](https://github.com/datalayer/jupyter-kernel-client/pull/66) Start a kernel when server_url ends in a slash | Dec 2026 |
 | [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) | [#1162](https://github.com/zereight/gitlab-mcp/pull/1162) Return get_users lookup failures as tool errors and match usernames case-insensitively | Dec 2026 |
 | [redis/mcp-redis](https://github.com/redis/mcp-redis) | [#227](https://github.com/redis/mcp-redis/pull/227) Reject a negative expiration before writing | Dec 2026 |
