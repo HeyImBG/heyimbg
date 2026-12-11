@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 25 merged pull requests across 15 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 27 merged pull requests across 15 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-25-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-27-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -15,6 +15,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#66](https://github.com/datalayer/jupyter-kernel-client/pull/66) Start a kernel when server_url ends in a slash | Dec 2026 |
+| [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) | [#1162](https://github.com/zereight/gitlab-mcp/pull/1162) Return get_users lookup failures as tool errors and match usernames case-insensitively | Dec 2026 |
 | [redis/mcp-redis](https://github.com/redis/mcp-redis) | [#227](https://github.com/redis/mcp-redis/pull/227) Reject a negative expiration before writing | Dec 2026 |
 | [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) | [#1390](https://github.com/jo-duchan/tapflow/pull/1390) Show the relay's error when removing a member or changing a role fails | Dec 2026 |
 | [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#669](https://github.com/CopilotKit/aimock/pull/669) Match responseFormat fixtures on the Responses API text.format | Dec 2026 |
