@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 30 merged pull requests across 17 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 31 merged pull requests across 18 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-30-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-31-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,7 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [atomicstrata/llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) | [#329](https://github.com/atomicstrata/llm-wiki-compiler/pull/329) Accept wildcard binds in the viewer with a per-connection allowed-host policy | Dec 2026 |
 | [punkpeye/mcp-remote](https://github.com/punkpeye/mcp-remote) | [#419](https://github.com/punkpeye/mcp-remote/pull/419) Exit when the host closes stdin while a browser sign-in is pending | Dec 2026 |
 | [CoWork-OS/CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) Reject an unparseable time filter instead of widening a prune | Dec 2026 |
 | [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | [#2236](https://github.com/doobidoo/mcp-memory-service/pull/2236) Backfill the semantic score for BM25-only hits in weighted fusion | Dec 2026 |
