@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 34 merged pull requests across 19 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 35 merged pull requests across 19 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-34-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-35-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,7 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) | [#469](https://github.com/Tiberriver256/mcp-server-azure-devops/pull/469) Return the work items of a link query in `list_work_items` | Dec 2026 |
 | [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | [#1731](https://github.com/jgravelle/jcodemunch-mcp/pull/1731) List both sides of a rename so a single-file refresh never advances the head past it | Dec 2026 |
 | [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | [#77](https://github.com/datalayer/fasta2a/pull/77) Make historyLength limit the answer, not the stored task, and return no messages for 0 | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#68](https://github.com/datalayer/jupyter-kernel-client/pull/68) Forget a kernel the server answers 404 or 410 for on shutdown | Dec 2026 |
