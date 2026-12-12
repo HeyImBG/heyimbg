@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 31 merged pull requests across 18 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 33 merged pull requests across 19 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-31-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-33-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | [#77](https://github.com/datalayer/fasta2a/pull/77) Make historyLength limit the answer, not the stored task, and return no messages for 0 | Dec 2026 |
+| [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#68](https://github.com/datalayer/jupyter-kernel-client/pull/68) Forget a kernel the server answers 404 or 410 for on shutdown | Dec 2026 |
 | [atomicstrata/llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) | [#329](https://github.com/atomicstrata/llm-wiki-compiler/pull/329) Accept wildcard binds in the viewer with a per-connection allowed-host policy | Dec 2026 |
 | [punkpeye/mcp-remote](https://github.com/punkpeye/mcp-remote) | [#419](https://github.com/punkpeye/mcp-remote/pull/419) Exit when the host closes stdin while a browser sign-in is pending | Dec 2026 |
 | [CoWork-OS/CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) Reject an unparseable time filter instead of widening a prune | Dec 2026 |
