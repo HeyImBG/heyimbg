@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 45 merged pull requests across 20 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 46 merged pull requests across 20 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-45-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-46-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -15,7 +15,6 @@ Vulnerabilities reported privately to maintainers, fixed upstream and credited i
 
 | Project | Finding | Fix | Credit |
 |---|---|---|---|
-| [NPC-Worldwide/npcpy](https://github.com/NPC-Worldwide/npcpy) | [#461](https://github.com/NPC-Worldwide/npcpy/pull/461) Import KnowledgeStore in the knowledge graph node, edge and ingest routes | Dec 2026 |
 | [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
 
 ## Open-source contributions
@@ -24,6 +23,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | [#1732](https://github.com/jgravelle/jcodemunch-mcp/pull/1732) Read git status with -z in subject_state so a dirty non-ASCII file stops refusing absence · [credited in v1.108.538](https://github.com/jgravelle/jcodemunch-mcp/releases/tag/v1.108.538) | Dec 2026 |
+| [NPC-Worldwide/npcpy](https://github.com/NPC-Worldwide/npcpy) | [#461](https://github.com/NPC-Worldwide/npcpy/pull/461) Import KnowledgeStore in the knowledge graph node, edge and ingest routes | Dec 2026 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [#645](https://github.com/chunkhound/chunkhound/pull/645) Drop spaces around comma-separated include/exclude env patterns | Dec 2026 |
 | [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#721](https://github.com/CopilotKit/aimock/pull/721) Answer text, srt and vtt transcription formats with plain text | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#70](https://github.com/datalayer/jupyter-kernel-client/pull/70) Pass is_alive's timeout to the kernel manager | Dec 2026 |
