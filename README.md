@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 42 merged pull requests across 19 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 44 merged pull requests across 19 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-42-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-44-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [#645](https://github.com/chunkhound/chunkhound/pull/645) Drop spaces around comma-separated include/exclude env patterns | Dec 2026 |
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | [#721](https://github.com/CopilotKit/aimock/pull/721) Answer text, srt and vtt transcription formats with plain text | Dec 2026 |
 | [datalayer/jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | [#70](https://github.com/datalayer/jupyter-kernel-client/pull/70) Pass is_alive's timeout to the kernel manager | Dec 2026 |
 | [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | [#79](https://github.com/datalayer/fasta2a/pull/79) Raise UnexpectedResponseError when stream_message gets an HTTP error status | Dec 2026 |
 | [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | [#78](https://github.com/datalayer/fasta2a/pull/78) Accept a message configuration without acceptedOutputModes | Dec 2026 |
