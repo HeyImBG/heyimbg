@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 49 merged pull requests across 22 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 50 merged pull requests across 22 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-49-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-50-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,7 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | [#81](https://github.com/datalayer/fasta2a/pull/81) Return TaskNotFound from tasks/cancel before queueing a cancel for an unknown task | Dec 2026 |
 | [im-xiangda-li/ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) | [#238](https://github.com/im-xiangda-li/ProxmoxMCP-Plus/pull/238) List a shared storage once in backup, ISO and template inventories | Dec 2026 |
 | [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) | [#153](https://github.com/knowsuchagency/mcp2cli/pull/153) Follow `nextCursor` when listing MCP resources, templates and prompts | Dec 2026 |
 | [happier-dev/happier](https://github.com/happier-dev/happier) | [#1205](https://github.com/happier-dev/happier/pull/1205) Price dash-versioned Claude model ids by their version | Dec 2026 |
