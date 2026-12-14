@@ -4,7 +4,7 @@
 Run from the repo root: python3 scripts/update_profile.py
 Needs the gh CLI, signed in.
 """
-import collections, datetime as dt, json, re, subprocess
+import collections, datetime as dt, hashlib, json, re, subprocess
 from pathlib import Path
 
 EXCLUDE = ["-user:HeyImBG", "-repo:dorukmemk/GTUCYBER", "-repo:dorukmemk/GTU-DPS",
@@ -86,6 +86,9 @@ def main():
         path.write_text(t)
     readme = ROOT / "README.md"
     t = readme.read_text()
+    for name in layouts:  # cache-bust: GitHub's image proxy keeps old SVGs otherwise
+        v = hashlib.sha1((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
+        t = sub(readme, rf'assets/{re.escape(name)}(\?v=\w+)?"', f'assets/{name}?v={v}"', t)
     t = sub(readme, r"Merged_PRs-\d+", f"Merged_PRs-{n}", t)
     t = sub(readme, r"\d+ merged pull requests across \d+",
             f"{n} merged pull requests across {projects}", t)

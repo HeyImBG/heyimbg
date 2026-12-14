@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 56 merged pull requests across 24 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=54391922">
+  <img src="assets/hero.svg?v=0f6895a5" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 57 merged pull requests across 24 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-56-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-57-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -16,12 +16,6 @@ Vulnerabilities reported privately to maintainers, fixed upstream and credited i
 | Project | Finding | Fix | Credit |
 |---|---|---|---|
 | [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
-
-## Open-source contributions
-
-Merged pull requests to AI agent and MCP projects: weekly chart in the header above.
-
-[See all merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests)
 
 ## Projects
 
