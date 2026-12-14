@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 46 merged pull requests across 20 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 48 merged pull requests across 21 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-46-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-48-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
@@ -23,6 +23,8 @@ Merged pull requests to AI agent and MCP projects, newest first.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) | [#153](https://github.com/knowsuchagency/mcp2cli/pull/153) Follow `nextCursor` when listing MCP resources, templates and prompts | Dec 2026 |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | [#1205](https://github.com/happier-dev/happier/pull/1205) Price dash-versioned Claude model ids by their version | Dec 2026 |
 | [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | [#1732](https://github.com/jgravelle/jcodemunch-mcp/pull/1732) Read git status with -z in subject_state so a dirty non-ASCII file stops refusing absence · [credited in v1.108.538](https://github.com/jgravelle/jcodemunch-mcp/releases/tag/v1.108.538) | Dec 2026 |
 | [NPC-Worldwide/npcpy](https://github.com/NPC-Worldwide/npcpy) | [#461](https://github.com/NPC-Worldwide/npcpy/pull/461) Import KnowledgeStore in the knowledge graph node, edge and ingest routes | Dec 2026 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [#645](https://github.com/chunkhound/chunkhound/pull/645) Drop spaces around comma-separated include/exclude env patterns | Dec 2026 |
