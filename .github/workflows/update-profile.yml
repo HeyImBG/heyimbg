@@ -17,21 +17,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A re-run replays the old commit; always start from the branch tip.
+          ref: ${{ github.ref_name }}
 
-      - name: Refresh counts and weekly chart
+      - name: Refresh counts and weekly chart, then commit
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_profile.py
-
-      - name: Commit if changed
         run: |
-          if git diff --quiet; then
-            echo "No change."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/hero.svg assets/hero-mobile.svg
-          git commit -m "Profile: daily stats update"
-          git pull --rebase origin "$GITHUB_REF_NAME"
-          git push
+          # The script recomputes the stats into the current files, so if the
+          # branch moved under us, regenerate on the new tip instead of rebasing.
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            python3 scripts/update_profile.py
+            if git diff --quiet; then
+              echo "No change."
+              exit 0
+            fi
+            git add README.md assets/hero.svg assets/hero-mobile.svg
+            git commit -m "Profile: daily stats update"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt), retrying on the new tip."
+            sleep 5
+          done
+          exit 1
