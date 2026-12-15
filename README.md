@@ -9,6 +9,28 @@
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 
+## What I fix
+
+My merged upstream pull requests, sorted by the bug each one fixes.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=dcb1d16d">
+  <img src="assets/fixes.svg?v=8be9042b" width="100%" alt="What I fix, by bug class: rejecting bad input 11, config, env and URL parsing 8, wrong requests to external APIs 8, connections and hangs 8, broken code and wrong math 6, data loss and unsafe deletes 5, making errors visible 5, spec and API compatibility 4, security and permissions 4, reading git output 3, CI and dependencies 2.">
+</picture>
+
+### Selected fixes
+
+| Project | What was wrong | Fix |
+|---|---|---|
+| [happier](https://github.com/happier-dev/happier) | The hook meant to stop destructive git commands blocked nothing in Claude Code. | [#1153](https://github.com/happier-dev/happier/pull/1153) |
+| [chunkhound](https://github.com/chunkhound/chunkhound) | An interrupted compaction could replace the real database with an empty one. | [#626](https://github.com/chunkhound/chunkhound/pull/626) |
+| [CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | A typo in a time filter widened a prune to every session. | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) |
+| [fasta2a](https://github.com/datalayer/fasta2a) | `historyLength` trimmed the stored task, deleting old messages for good. | [#77](https://github.com/datalayer/fasta2a/pull/77) |
+| [mcp-redis](https://github.com/redis/mcp-redis) | `REDIS_SSL=True` silently left TLS off. | [#224](https://github.com/redis/mcp-redis/pull/224) |
+| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) | Code search ignored the filename, path and extension filters. | [#1166](https://github.com/zereight/gitlab-mcp/pull/1166) |
+| [jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | `execute_interactive` waited forever after the websocket closed. | [#67](https://github.com/datalayer/jupyter-kernel-client/pull/67) |
+| [aimock](https://github.com/CopilotKit/aimock) | Malformed Bedrock, Gemini and Responses requests crashed with a 500 instead of a 400. | [#747](https://github.com/CopilotKit/aimock/pull/747) · [#750](https://github.com/CopilotKit/aimock/pull/750) · [#751](https://github.com/CopilotKit/aimock/pull/751) |
+
 ## Security disclosures
 
 Vulnerabilities reported privately to maintainers, fixed upstream and credited in the release notes.

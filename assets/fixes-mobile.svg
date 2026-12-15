@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1160" viewBox="0 0 600 1160" role="img" aria-labelledby="t d">
+  <title id="t">What I fix: merged upstream pull requests sorted by bug class</title>
+  <desc id="d">Snapshot Dec 15 2026. Most are quiet bugs: nothing crashes, the tool just does the wrong thing. 11 rejecting bad input; 8 config, env and url parsing; 8 wrong requests to external apis; 8 connections and hangs; 6 broken code and wrong math; 5 data loss and unsafe deletes; 5 making errors visible; 4 spec and api compatibility; 4 security and permissions; 3 reading git output; 2 ci and dependencies.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1015"/>
+      <stop offset="1" stop-color="#0f1a1f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#16242a" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.1" cy="0.05" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .dim{fill:#6b8790}.txt{fill:#c9d6da}.acc{fill:#2dd4bf}.hi{fill:#eef5f6}
+    </style>
+  </defs>
+  <rect width="600" height="1160" rx="16" fill="url(#bg)"/>
+  <rect width="600" height="1160" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect width="600" height="1160" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="599" height="1159" rx="15.5" fill="none" stroke="#1f3038"/>
+  <text x="32" y="48" class="mono" font-size="15"><tspan class="acc">$</tspan><tspan class="txt"> git log --merged | sort-by bug</tspan></text>
+  <text x="30" y="106" class="sans hi" font-size="40" font-weight="800" letter-spacing="-0.5">What I fix</text>
+  <text x="32" y="142" class="sans txt" font-size="19">Quiet bugs: nothing crashes, the tool</text>
+  <text x="32" y="168" class="sans txt" font-size="19">just does the wrong thing.</text>
+  <line x1="32" y1="190" x2="568" y2="190" stroke="#1f3038"/>
+  <text x="66" y="236" text-anchor="end" class="mono acc" font-size="24" font-weight="700">11</text>
+  <text x="84" y="236" class="sans hi" font-size="19" font-weight="700">Rejecting bad input</text>
+  <rect x="84" y="248" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="248" width="330" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <text x="84" y="280" class="sans dim" font-size="15">Malformed requests get a clear 400, not a 500 or a guess</text>
+  <text x="66" y="316" text-anchor="end" class="mono acc" font-size="24" font-weight="700">8</text>
+  <text x="84" y="316" class="sans hi" font-size="19" font-weight="700">Config, env and URL parsing</text>
+  <rect x="84" y="328" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="328" width="240" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <text x="84" y="360" class="sans dim" font-size="15">True, spaces and trailing slashes read as users write them</text>
+  <text x="66" y="396" text-anchor="end" class="mono acc" font-size="24" font-weight="700">8</text>
+  <text x="84" y="396" class="sans hi" font-size="19" font-weight="700">Wrong requests to external APIs</text>
+  <rect x="84" y="408" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="408" width="240" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <text x="84" y="440" class="sans dim" font-size="15">Filters and pagination that were silently ignored now work</text>
+  <text x="66" y="476" text-anchor="end" class="mono acc" font-size="24" font-weight="700">8</text>
+  <text x="84" y="476" class="sans hi" font-size="19" font-weight="700">Connections and hangs</text>
+  <rect x="84" y="488" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="488" width="240" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <text x="84" y="520" class="sans dim" font-size="15">No more waiting forever or losing the first output</text>
+  <text x="66" y="556" text-anchor="end" class="mono txt" font-size="24" font-weight="700">6</text>
+  <text x="84" y="556" class="sans hi" font-size="19" font-weight="600">Broken code and wrong math</text>
+  <rect x="84" y="568" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="568" width="180" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="600" class="sans dim" font-size="15">Missing imports, dead routes, wrong prices and rounding</text>
+  <text x="66" y="636" text-anchor="end" class="mono txt" font-size="24" font-weight="700">5</text>
+  <text x="84" y="636" class="sans hi" font-size="19" font-weight="600">Data loss and unsafe deletes</text>
+  <rect x="84" y="648" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="648" width="150" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="680" class="sans dim" font-size="15">Configs, databases and history no longer get wiped</text>
+  <text x="66" y="716" text-anchor="end" class="mono txt" font-size="24" font-weight="700">5</text>
+  <text x="84" y="716" class="sans hi" font-size="19" font-weight="600">Making errors visible</text>
+  <rect x="84" y="728" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="728" width="150" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="760" class="sans dim" font-size="15">Real errors surface instead of looking like no results</text>
+  <text x="66" y="796" text-anchor="end" class="mono txt" font-size="24" font-weight="700">4</text>
+  <text x="84" y="796" class="sans hi" font-size="19" font-weight="600">Spec and API compatibility</text>
+  <rect x="84" y="808" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="808" width="120" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="840" class="sans dim" font-size="15">Mocks answer exactly like the real OpenAI and JupyterLab</text>
+  <text x="66" y="876" text-anchor="end" class="mono txt" font-size="24" font-weight="700">4</text>
+  <text x="84" y="876" class="sans hi" font-size="19" font-weight="600">Security and permissions</text>
+  <rect x="84" y="888" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="888" width="120" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="920" class="sans dim" font-size="15">Leaked keys, token file modes, host checks on wildcard binds</text>
+  <text x="66" y="956" text-anchor="end" class="mono txt" font-size="24" font-weight="700">3</text>
+  <text x="84" y="956" class="sans hi" font-size="19" font-weight="600">Reading git output</text>
+  <rect x="84" y="968" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="968" width="90" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="1000" class="sans dim" font-size="15">-z parsing for non-ASCII paths and renamed files</text>
+  <text x="66" y="1036" text-anchor="end" class="mono txt" font-size="24" font-weight="700">2</text>
+  <text x="84" y="1036" class="sans hi" font-size="19" font-weight="600">CI and dependencies</text>
+  <rect x="84" y="1048" width="330" height="10" rx="5" fill="#13222a"/><rect x="84" y="1048" width="60" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="84" y="1080" class="sans dim" font-size="15">Broken pipelines back to green</text>
+  <text x="32" y="1130" class="mono dim" font-size="13">snapshot · dec 15 2026<tspan class="acc"> · </tspan>mostly MCP and agent tools</text>
+</svg>
