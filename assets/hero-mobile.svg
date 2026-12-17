@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1170" viewBox="0 0 600 1170" role="img" aria-labelledby="t d">
   <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
-  <desc id="d">Cybersecurity student at Gebze Technical University. 74 merged pull requests across 28 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 77 merged pull requests across 31 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/><stop offset="1" stop-color="#0f1a1f"/>
@@ -45,10 +45,10 @@
 
   <g class="mono">
     <rect x="36" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="58" y="496" font-size="48" font-weight="700" class="acc" id="n-prs">74</text>
+    <text x="58" y="496" font-size="48" font-weight="700" class="acc" id="n-prs">77</text>
     <text x="58" y="526" font-size="14" class="dim" letter-spacing="1">MERGED PRS</text>
     <rect x="308" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="330" y="496" font-size="48" font-weight="700" fill="#eef5f6" id="n-projects">28</text>
+    <text x="330" y="496" font-size="48" font-weight="700" fill="#eef5f6" id="n-projects">31</text>
     <text x="330" y="526" font-size="14" class="dim" letter-spacing="1">UPSTREAM PROJECTS</text>
     <rect x="36" y="562" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
     <text x="58" y="624" font-size="48" font-weight="700" fill="#eef5f6">2</text>
@@ -73,7 +73,7 @@
   <!-- chart:start -->
     <g class="mono">
     <text x="36" y="866" font-size="14" class="dim" letter-spacing="2">MERGED PRS / WEEK</text>
-    <text x="564" y="866" text-anchor="end" font-size="14" class="dim"><tspan class="acc">74</tspan> total · best week <tspan class="txt">34</tspan></text>
+    <text x="564" y="866" text-anchor="end" font-size="14" class="dim"><tspan class="acc">77</tspan> total · best week <tspan class="txt">34</tspan></text>
     <line x1="36" y1="1065.4" x2="564" y2="1065.4" stroke="#1f3038"/>
     <rect x="61.1" y="1060.7" width="81.8" height="4.7" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
     <text x="102.0" y="1052.3" text-anchor="middle" font-size="18" font-weight="700" fill="#eef5f6">1</text>
@@ -84,8 +84,8 @@
     <rect x="325.1" y="905.2" width="81.8" height="160.2" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
     <text x="366.0" y="896.8" text-anchor="middle" font-size="18" font-weight="700" fill="#eef5f6">34</text>
     <text x="366.0" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 7</text>
-    <rect x="457.1" y="938.2" width="81.8" height="127.2" rx="4" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-dasharray="4 3"/>
-    <text x="498.0" y="929.8" text-anchor="middle" font-size="18" font-weight="700" fill="#eef5f6">27</text>
+    <rect x="457.1" y="924.0" width="81.8" height="141.4" rx="4" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-dasharray="4 3"/>
+    <text x="498.0" y="915.6" text-anchor="middle" font-size="18" font-weight="700" fill="#eef5f6">30</text>
     <text x="498.0" y="1087.8" text-anchor="middle" font-size="14" class="dim">this week</text>
     </g>
     <!-- chart:end -->
