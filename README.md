@@ -14,8 +14,8 @@
 My merged upstream pull requests, sorted by the bug each one fixes.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=dcb1d16d">
-  <img src="assets/fixes.svg?v=8be9042b" width="100%" alt="What I fix, by bug class: rejecting bad input 11, config, env and URL parsing 8, wrong requests to external APIs 8, connections and hangs 8, broken code and wrong math 6, data loss and unsafe deletes 5, making errors visible 5, spec and API compatibility 4, security and permissions 4, reading git output 3, CI and dependencies 2.">
+  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=49ea8d12">
+  <img src="assets/fixes.svg?v=d55e4014" width="100%" alt="What I fix, by bug class: rejecting bad input 12, config, env and URL parsing 10, wrong requests to external APIs 10, connections and hangs 8, broken code and wrong math 6, text, Unicode and git output 6, data loss and unsafe deletes 5, making errors visible 5, spec and API compatibility 5, tests, docs and small features 5, security and permissions 4, CI and dependencies 2.">
 </picture>
 
 ### Selected fixes

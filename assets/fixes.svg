@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="816" viewBox="0 0 1200 816" role="img" aria-labelledby="t d">
   <title id="t">What I fix: merged upstream pull requests sorted by bug class</title>
-  <desc id="d">Snapshot Dec 15 2026. Most are quiet bugs: nothing crashes, the tool just does the wrong thing. 11 rejecting bad input; 8 config, env and url parsing; 8 wrong requests to external apis; 8 connections and hangs; 6 broken code and wrong math; 5 data loss and unsafe deletes; 5 making errors visible; 4 spec and api compatibility; 4 security and permissions; 3 reading git output; 2 ci and dependencies.</desc>
+  <desc id="d">Snapshot Dec 18 2026. Most are quiet bugs: nothing crashes, the tool just does the wrong thing. 12 rejecting bad input; 10 config, env and url parsing; 10 wrong requests to external apis; 8 connections and hangs; 6 broken code and wrong math; 6 text, unicode and git output; 5 data loss and unsafe deletes; 5 making errors visible; 5 spec and api compatibility; 5 tests, docs and small features; 4 security and permissions; 2 ci and dependencies.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/>
@@ -19,68 +19,73 @@
       .dim{fill:#6b8790}.txt{fill:#c9d6da}.acc{fill:#2dd4bf}.hi{fill:#eef5f6}
     </style>
   </defs>
-  <rect width="1200" height="770" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="770" rx="16" fill="url(#grid)" opacity="0.55"/>
-  <rect width="1200" height="770" rx="16" fill="url(#glow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="769" rx="15.5" fill="none" stroke="#1f3038"/>
+  <rect width="1200" height="816" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="816" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="816" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="815" rx="15.5" fill="none" stroke="#1f3038"/>
   <text x="48" y="52" class="mono" font-size="15"><tspan class="acc">$</tspan><tspan class="txt"> git log --merged --author=HeyImBG | sort-by bug-class</tspan></text>
-  <text x="1152" y="52" text-anchor="end" class="mono dim" font-size="12" letter-spacing="2">SNAPSHOT · DEC 15 2026</text>
+  <text x="1152" y="52" text-anchor="end" class="mono dim" font-size="12" letter-spacing="2">SNAPSHOT · DEC 18 2026</text>
   <text x="46" y="108" class="sans hi" font-size="38" font-weight="800" letter-spacing="-0.5">What I fix</text>
   <text x="48" y="142" class="sans txt" font-size="18">Most are quiet bugs: nothing crashes, the tool just does the wrong thing and nobody notices.</text>
   <line x1="48" y1="166" x2="1152" y2="166" stroke="#1f3038"/>
-  <text x="92" y="210" text-anchor="end" class="mono acc" font-size="22" font-weight="700">11</text>
+  <text x="92" y="210" text-anchor="end" class="mono acc" font-size="22" font-weight="700">12</text>
   <text x="116" y="210" class="sans hi" font-size="17" font-weight="700">Rejecting bad input</text>
-  <rect x="420" y="200" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="200" width="220" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <rect x="420" y="200" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="200" width="240" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
   <text x="672" y="210" class="sans dim" font-size="15">Malformed requests get a clear 400, not a 500 or a guess</text>
   <line x1="48" y1="228" x2="1152" y2="228" stroke="#16242a"/>
-  <text x="92" y="256" text-anchor="end" class="mono acc" font-size="22" font-weight="700">8</text>
+  <text x="92" y="256" text-anchor="end" class="mono acc" font-size="22" font-weight="700">10</text>
   <text x="116" y="256" class="sans hi" font-size="17" font-weight="700">Config, env and URL parsing</text>
-  <rect x="420" y="246" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="246" width="160" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
-  <text x="672" y="256" class="sans dim" font-size="15">True, spaces and trailing slashes read as users write them</text>
+  <rect x="420" y="246" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="246" width="200" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <text x="672" y="256" class="sans dim" font-size="15">True, CRLF, IPv6 hosts and trailing slashes read right</text>
   <line x1="48" y1="274" x2="1152" y2="274" stroke="#16242a"/>
-  <text x="92" y="302" text-anchor="end" class="mono acc" font-size="22" font-weight="700">8</text>
+  <text x="92" y="302" text-anchor="end" class="mono acc" font-size="22" font-weight="700">10</text>
   <text x="116" y="302" class="sans hi" font-size="17" font-weight="700">Wrong requests to external APIs</text>
-  <rect x="420" y="292" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="292" width="160" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <rect x="420" y="292" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="292" width="200" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
   <text x="672" y="302" class="sans dim" font-size="15">Filters and pagination that were silently ignored now work</text>
   <line x1="48" y1="320" x2="1152" y2="320" stroke="#16242a"/>
   <text x="92" y="348" text-anchor="end" class="mono acc" font-size="22" font-weight="700">8</text>
   <text x="116" y="348" class="sans hi" font-size="17" font-weight="700">Connections and hangs</text>
-  <rect x="420" y="338" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="338" width="160" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
+  <rect x="420" y="338" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="338" width="160" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.85"/>
   <text x="672" y="348" class="sans dim" font-size="15">No more waiting forever or losing the first output</text>
   <line x1="48" y1="366" x2="1152" y2="366" stroke="#16242a"/>
   <text x="92" y="394" text-anchor="end" class="mono txt" font-size="22" font-weight="700">6</text>
   <text x="116" y="394" class="sans hi" font-size="17" font-weight="600">Broken code and wrong math</text>
-  <rect x="420" y="384" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="384" width="120" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <rect x="420" y="384" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="384" width="120" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
   <text x="672" y="394" class="sans dim" font-size="15">Missing imports, dead routes, wrong prices and rounding</text>
   <line x1="48" y1="412" x2="1152" y2="412" stroke="#16242a"/>
-  <text x="92" y="440" text-anchor="end" class="mono txt" font-size="22" font-weight="700">5</text>
-  <text x="116" y="440" class="sans hi" font-size="17" font-weight="600">Data loss and unsafe deletes</text>
-  <rect x="420" y="430" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="430" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="440" class="sans dim" font-size="15">Configs, databases and history no longer get wiped</text>
+  <text x="92" y="440" text-anchor="end" class="mono txt" font-size="22" font-weight="700">6</text>
+  <text x="116" y="440" class="sans hi" font-size="17" font-weight="600">Text, Unicode and git output</text>
+  <rect x="420" y="430" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="430" width="120" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="440" class="sans dim" font-size="15">Accents, emoji, terminal codes and non-ASCII git paths</text>
   <line x1="48" y1="458" x2="1152" y2="458" stroke="#16242a"/>
   <text x="92" y="486" text-anchor="end" class="mono txt" font-size="22" font-weight="700">5</text>
-  <text x="116" y="486" class="sans hi" font-size="17" font-weight="600">Making errors visible</text>
-  <rect x="420" y="476" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="476" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="486" class="sans dim" font-size="15">Real errors surface instead of looking like no results</text>
+  <text x="116" y="486" class="sans hi" font-size="17" font-weight="600">Data loss and unsafe deletes</text>
+  <rect x="420" y="476" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="476" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="486" class="sans dim" font-size="15">Configs, databases and history no longer get wiped</text>
   <line x1="48" y1="504" x2="1152" y2="504" stroke="#16242a"/>
-  <text x="92" y="532" text-anchor="end" class="mono txt" font-size="22" font-weight="700">4</text>
-  <text x="116" y="532" class="sans hi" font-size="17" font-weight="600">Spec and API compatibility</text>
-  <rect x="420" y="522" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="522" width="80" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="532" class="sans dim" font-size="15">Mocks answer exactly like the real OpenAI and JupyterLab</text>
+  <text x="92" y="532" text-anchor="end" class="mono txt" font-size="22" font-weight="700">5</text>
+  <text x="116" y="532" class="sans hi" font-size="17" font-weight="600">Making errors visible</text>
+  <rect x="420" y="522" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="522" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="532" class="sans dim" font-size="15">Real errors surface instead of looking like no results</text>
   <line x1="48" y1="550" x2="1152" y2="550" stroke="#16242a"/>
-  <text x="92" y="578" text-anchor="end" class="mono txt" font-size="22" font-weight="700">4</text>
-  <text x="116" y="578" class="sans hi" font-size="17" font-weight="600">Security and permissions</text>
-  <rect x="420" y="568" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="568" width="80" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="578" class="sans dim" font-size="15">Leaked keys, token file modes, host checks on wildcard binds</text>
+  <text x="92" y="578" text-anchor="end" class="mono txt" font-size="22" font-weight="700">5</text>
+  <text x="116" y="578" class="sans hi" font-size="17" font-weight="600">Spec and API compatibility</text>
+  <rect x="420" y="568" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="568" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="578" class="sans dim" font-size="15">Mocks answer exactly like the real OpenAI, Linear and Jupyter</text>
   <line x1="48" y1="596" x2="1152" y2="596" stroke="#16242a"/>
-  <text x="92" y="624" text-anchor="end" class="mono txt" font-size="22" font-weight="700">3</text>
-  <text x="116" y="624" class="sans hi" font-size="17" font-weight="600">Reading git output</text>
-  <rect x="420" y="614" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="614" width="60" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="624" class="sans dim" font-size="15">-z parsing for non-ASCII paths and renamed files</text>
+  <text x="92" y="624" text-anchor="end" class="mono txt" font-size="22" font-weight="700">5</text>
+  <text x="116" y="624" class="sans hi" font-size="17" font-weight="600">Tests, docs and small features</text>
+  <rect x="420" y="614" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="614" width="100" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="624" class="sans dim" font-size="15">Regression tests, benchmarks, examples, TOML highlighting</text>
   <line x1="48" y1="642" x2="1152" y2="642" stroke="#16242a"/>
-  <text x="92" y="670" text-anchor="end" class="mono txt" font-size="22" font-weight="700">2</text>
-  <text x="116" y="670" class="sans hi" font-size="17" font-weight="600">CI and dependencies</text>
-  <rect x="420" y="660" width="220" height="10" rx="5" fill="#13222a"/><rect x="420" y="660" width="40" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
-  <text x="672" y="670" class="sans dim" font-size="15">Broken pipelines back to green</text>
-  <text x="48" y="736" class="mono dim" font-size="13">mostly MCP servers and AI agent tooling<tspan class="acc"> · </tspan>most active: <tspan class="txt">datalayer · aimock · gitlab-mcp · adloop · happier</tspan></text>
+  <text x="92" y="670" text-anchor="end" class="mono txt" font-size="22" font-weight="700">4</text>
+  <text x="116" y="670" class="sans hi" font-size="17" font-weight="600">Security and permissions</text>
+  <rect x="420" y="660" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="660" width="80" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="670" class="sans dim" font-size="15">Leaked keys, token file modes, host checks on wildcard binds</text>
+  <line x1="48" y1="688" x2="1152" y2="688" stroke="#16242a"/>
+  <text x="92" y="716" text-anchor="end" class="mono txt" font-size="22" font-weight="700">2</text>
+  <text x="116" y="716" class="sans hi" font-size="17" font-weight="600">CI and dependencies</text>
+  <rect x="420" y="706" width="240" height="10" rx="5" fill="#13222a"/><rect x="420" y="706" width="40" height="10" rx="5" fill="#2dd4bf" fill-opacity="0.4"/>
+  <text x="672" y="716" class="sans dim" font-size="15">Broken pipelines back to green</text>
+  <text x="48" y="782" class="mono dim" font-size="13">mostly MCP servers and AI agent tooling<tspan class="acc"> · </tspan>most active: <tspan class="txt">datalayer · aimock · gitlab-mcp · adloop · happier</tspan></text>
 </svg>

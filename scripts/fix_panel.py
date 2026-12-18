@@ -8,19 +8,20 @@ repo root: python3 scripts/fix_panel.py
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-SNAPSHOT = "DEC 15 2026"
+SNAPSHOT = "DEC 18 2026"
 # (merged PRs, bug class, what the fixes do)
 CLASSES = [
-    (11, "Rejecting bad input", "Malformed requests get a clear 400, not a 500 or a guess"),
-    (8, "Config, env and URL parsing", "True, spaces and trailing slashes read as users write them"),
-    (8, "Wrong requests to external APIs", "Filters and pagination that were silently ignored now work"),
+    (12, "Rejecting bad input", "Malformed requests get a clear 400, not a 500 or a guess"),
+    (10, "Config, env and URL parsing", "True, CRLF, IPv6 hosts and trailing slashes read right"),
+    (10, "Wrong requests to external APIs", "Filters and pagination that were silently ignored now work"),
     (8, "Connections and hangs", "No more waiting forever or losing the first output"),
     (6, "Broken code and wrong math", "Missing imports, dead routes, wrong prices and rounding"),
+    (6, "Text, Unicode and git output", "Accents, emoji, terminal codes and non-ASCII git paths"),
     (5, "Data loss and unsafe deletes", "Configs, databases and history no longer get wiped"),
     (5, "Making errors visible", "Real errors surface instead of looking like no results"),
-    (4, "Spec and API compatibility", "Mocks answer exactly like the real OpenAI and JupyterLab"),
+    (5, "Spec and API compatibility", "Mocks answer exactly like the real OpenAI, Linear and Jupyter"),
+    (5, "Tests, docs and small features", "Regression tests, benchmarks, examples, TOML highlighting"),
     (4, "Security and permissions", "Leaked keys, token file modes, host checks on wildcard binds"),
-    (3, "Reading git output", "-z parsing for non-ASCII paths and renamed files"),
     (2, "CI and dependencies", "Broken pipelines back to green"),
 ]
 MOST_ACTIVE = "datalayer · aimock · gitlab-mcp · adloop · happier"
