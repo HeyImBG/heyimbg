@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="t d">
   <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
-  <desc id="d">Cybersecurity student at Gebze Technical University. 96 merged pull requests across 37 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 100 merged pull requests across 39 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/>
@@ -52,11 +52,11 @@
   <!-- stats -->
   <g class="mono">
     <rect x="48" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="70" y="370" font-size="46" font-weight="700" class="acc" id="n-prs">96</text>
+    <text x="70" y="370" font-size="46" font-weight="700" class="acc" id="n-prs">100</text>
     <text x="70" y="398" font-size="12" class="dim" letter-spacing="1.5">MERGED PULL REQUESTS</text>
 
     <rect x="326" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="348" y="370" font-size="46" font-weight="700" fill="#eef5f6" id="n-projects">37</text>
+    <text x="348" y="370" font-size="46" font-weight="700" fill="#eef5f6" id="n-projects">39</text>
     <text x="348" y="398" font-size="12" class="dim" letter-spacing="1.5">UPSTREAM PROJECTS</text>
 
     <rect x="604" y="312" width="262" height="104" rx="10" fill="#0d171b" stroke="#1f3038"/>
@@ -85,20 +85,23 @@
   <!-- chart:start -->
     <g class="mono">
     <text x="48" y="568" font-size="12" class="dim" letter-spacing="2">MERGED PRS / WEEK</text>
-    <text x="1152" y="568" text-anchor="end" font-size="12" class="dim"><tspan class="acc">96</tspan> total · best week <tspan class="txt">49</tspan></text>
+    <text x="1152" y="568" text-anchor="end" font-size="12" class="dim"><tspan class="acc">100</tspan> total · best week <tspan class="txt">52</tspan></text>
     <line x1="48" y1="763.2" x2="1152" y2="763.2" stroke="#1f3038"/>
-    <rect x="144.0" y="759.9" width="84.0" height="3.3" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="186.0" y="752.7" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">1</text>
-    <text x="186.0" y="782.4" text-anchor="middle" font-size="12" class="dim">Nov 23</text>
-    <rect x="420.0" y="723.6" width="84.0" height="39.6" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="462.0" y="716.4" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">12</text>
-    <text x="462.0" y="782.4" text-anchor="middle" font-size="12" class="dim">Nov 30</text>
-    <rect x="696.0" y="651.1" width="84.0" height="112.1" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="738.0" y="643.9" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">34</text>
-    <text x="738.0" y="782.4" text-anchor="middle" font-size="12" class="dim">Dec 7</text>
-    <rect x="972.0" y="601.6" width="84.0" height="161.6" rx="4" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-dasharray="4 3"/>
-    <text x="1014.0" y="594.4" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">49</text>
-    <text x="1014.0" y="782.4" text-anchor="middle" font-size="12" class="dim">this week</text>
+    <rect x="116.4" y="760.1" width="84.0" height="3.1" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="158.4" y="752.9" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">1</text>
+    <text x="158.4" y="782.4" text-anchor="middle" font-size="12" class="dim">Nov 23</text>
+    <rect x="337.2" y="725.9" width="84.0" height="37.3" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="379.2" y="718.7" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">12</text>
+    <text x="379.2" y="782.4" text-anchor="middle" font-size="12" class="dim">Nov 30</text>
+    <rect x="558.0" y="657.5" width="84.0" height="105.7" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="600.0" y="650.3" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">34</text>
+    <text x="600.0" y="782.4" text-anchor="middle" font-size="12" class="dim">Dec 7</text>
+    <rect x="778.8" y="601.6" width="84.0" height="161.6" rx="4" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="820.8" y="594.4" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">52</text>
+    <text x="820.8" y="782.4" text-anchor="middle" font-size="12" class="dim">Dec 14</text>
+    <rect x="999.6" y="760.1" width="84.0" height="3.1" rx="4" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-dasharray="4 3"/>
+    <text x="1041.6" y="752.9" text-anchor="middle" font-size="15" font-weight="700" fill="#eef5f6">1</text>
+    <text x="1041.6" y="782.4" text-anchor="middle" font-size="12" class="dim">this week</text>
     </g>
     <!-- chart:end -->
 
