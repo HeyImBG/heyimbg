@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=69a6d7fb">
-  <img src="assets/hero.svg?v=aefc766a" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 100 merged pull requests across 39 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <img src="assets/hero.svg?v=4b37677c" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 100 merged pull requests across 39 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
