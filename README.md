@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=18ca9ce1">
-  <img src="assets/hero.svg?v=4ac13c2f" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 100 merged pull requests across 39 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=69a6d7fb">
+  <img src="assets/hero.svg?v=aefc766a" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 100 merged pull requests across 39 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
@@ -14,8 +14,8 @@
 My merged upstream pull requests, sorted by the bug each one fixes.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=49ea8d12">
-  <img src="assets/fixes.svg?v=d55e4014" width="100%" alt="What I fix, by bug class: rejecting bad input 12, config, env and URL parsing 10, wrong requests to external APIs 10, connections and hangs 8, broken code and wrong math 6, text, Unicode and git output 6, data loss and unsafe deletes 5, making errors visible 5, spec and API compatibility 5, tests, docs and small features 5, security and permissions 4, CI and dependencies 2.">
+  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=8dac5a95">
+  <img src="assets/fixes.svg?v=9d3acbed" width="100%" alt="What I fix, by bug class: config, env and URL parsing 14, rejecting bad input 13, spec and API compatibility 12, wrong requests to external APIs 12, connections and hangs 10, text, Unicode and terminal 8, broken code and wrong math 7, tests, docs and small features 7, data loss and unsafe deletes 5, making errors visible 5, security and permissions 5, CI and dependencies 2.">
 </picture>
 
 ### Selected fixes
@@ -23,13 +23,16 @@ My merged upstream pull requests, sorted by the bug each one fixes.
 | Project | What was wrong | Fix |
 |---|---|---|
 | [happier](https://github.com/happier-dev/happier) | The hook meant to stop destructive git commands blocked nothing in Claude Code. | [#1153](https://github.com/happier-dev/happier/pull/1153) |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research) | `urlparse` strips tabs and line breaks, so callback URL validation checked a different string than the one used. | [#11311](https://github.com/LearningCircuit/local-deep-research/pull/11311) |
 | [chunkhound](https://github.com/chunkhound/chunkhound) | An interrupted compaction could replace the real database with an empty one. | [#626](https://github.com/chunkhound/chunkhound/pull/626) |
+| [mcp-redis](https://github.com/redis/mcp-redis) | `REDIS_SSL=True` silently left TLS off. | [#224](https://github.com/redis/mcp-redis/pull/224) |
 | [CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | A typo in a time filter widened a prune to every session. | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) |
 | [fasta2a](https://github.com/datalayer/fasta2a) | `historyLength` trimmed the stored task, deleting old messages for good. | [#77](https://github.com/datalayer/fasta2a/pull/77) |
-| [mcp-redis](https://github.com/redis/mcp-redis) | `REDIS_SSL=True` silently left TLS off. | [#224](https://github.com/redis/mcp-redis/pull/224) |
+| [mcp2cli](https://github.com/knowsuchagency/mcp2cli) | With `--transport auto`, any error after a working handshake was retried over SSE, hiding the real error. | [#156](https://github.com/knowsuchagency/mcp2cli/pull/156) |
 | [gitlab-mcp](https://github.com/zereight/gitlab-mcp) | Code search ignored the filename, path and extension filters. | [#1166](https://github.com/zereight/gitlab-mcp/pull/1166) |
 | [jupyter-kernel-client](https://github.com/datalayer/jupyter-kernel-client) | `execute_interactive` waited forever after the websocket closed. | [#67](https://github.com/datalayer/jupyter-kernel-client/pull/67) |
 | [aimock](https://github.com/CopilotKit/aimock) | Malformed Bedrock, Gemini and Responses requests crashed with a 500 instead of a 400. | [#747](https://github.com/CopilotKit/aimock/pull/747) · [#750](https://github.com/CopilotKit/aimock/pull/750) · [#751](https://github.com/CopilotKit/aimock/pull/751) |
+| [aimock](https://github.com/CopilotKit/aimock) | Object tool arguments and Bedrock and Cohere tool results were lost or broke the response. | [#766](https://github.com/CopilotKit/aimock/pull/766) · [#772](https://github.com/CopilotKit/aimock/pull/772) · [#776](https://github.com/CopilotKit/aimock/pull/776) |
 
 ## Security disclosures
 
@@ -37,7 +40,7 @@ Vulnerabilities reported privately to maintainers, fixed upstream and credited i
 
 | Project | Finding | Fix | Credit |
 |---|---|---|---|
-| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/commit/67cb6e9) · Dec 2026 |
+| [CopilotKit/aimock](https://github.com/CopilotKit/aimock) | SSRF denylist bypass in remote `--fixtures` URLs via bracketed IPv6 and IPv4-embedded IPv6 addresses. Reported privately, reproduced by the maintainer. | [#670](https://github.com/CopilotKit/aimock/pull/670), shipped in v1.49.3 | [Release notes](https://github.com/CopilotKit/aimock/releases/tag/v1.49.3) · Dec 2026 |
 
 ## Projects
 

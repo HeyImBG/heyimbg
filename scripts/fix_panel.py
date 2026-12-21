@@ -8,23 +8,24 @@ repo root: python3 scripts/fix_panel.py
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-SNAPSHOT = "DEC 18 2026"
+SNAPSHOT = "DEC 21 2026"
 # (merged PRs, bug class, what the fixes do)
 CLASSES = [
-    (12, "Rejecting bad input", "Malformed requests get a clear 400, not a 500 or a guess"),
-    (10, "Config, env and URL parsing", "True, CRLF, IPv6 hosts and trailing slashes read right"),
-    (10, "Wrong requests to external APIs", "Filters and pagination that were silently ignored now work"),
-    (8, "Connections and hangs", "No more waiting forever or losing the first output"),
-    (6, "Broken code and wrong math", "Missing imports, dead routes, wrong prices and rounding"),
-    (6, "Text, Unicode and git output", "Accents, emoji, terminal codes and non-ASCII git paths"),
+    (14, "Config, env and URL parsing", "True, CRLF, IPv6 hosts, slashes and numeric limits read right"),
+    (13, "Rejecting bad input", "Malformed requests get a clear 400, not a 500 or a guess"),
+    (12, "Spec and API compatibility", "Mocks answer like the real OpenAI, Bedrock, Gemini and MCP"),
+    (12, "Wrong requests to external APIs", "Filters, args and uploads that were silently wrong now work"),
+    (10, "Connections and hangs", "No waiting forever, no false fallbacks, no orphaned kernels"),
+    (8, "Text, Unicode and terminal", "Accents, emoji, backspaces, captions and non-ASCII git paths"),
+    (7, "Broken code and wrong math", "Missing imports, dead routes, wrong prices and rounding"),
+    (7, "Tests, docs and small features", "Regression tests, refactors, examples and small features"),
     (5, "Data loss and unsafe deletes", "Configs, databases and history no longer get wiped"),
     (5, "Making errors visible", "Real errors surface instead of looking like no results"),
-    (5, "Spec and API compatibility", "Mocks answer exactly like the real OpenAI, Linear and Jupyter"),
-    (5, "Tests, docs and small features", "Regression tests, benchmarks, examples, TOML highlighting"),
-    (4, "Security and permissions", "Leaked keys, token file modes, host checks on wildcard binds"),
+    (5, "Security and permissions", "Leaked keys, token file modes, host checks, control chars in URLs"),
     (2, "CI and dependencies", "Broken pipelines back to green"),
 ]
-MOST_ACTIVE = "datalayer · aimock · gitlab-mcp · adloop · happier"
+MOST_ACTIVE = "datalayer · aimock · mcp2cli · gitlab-mcp · adloop"
+TOP = max(c for c, _, _ in CLASSES)
 ROOT = Path(__file__).resolve().parent.parent
 
 HEAD = """<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
@@ -83,7 +84,7 @@ def desktop():
         s.append(f'  <text x="92" y="{y}" text-anchor="end" class="mono {"acc" if hot else "txt"}" '
                  f'font-size="22" font-weight="700">{n}</text>')
         s.append(f'  <text x="116" y="{y}" class="sans hi" font-size="17" font-weight="{700 if hot else 600}">{escape(name)}</text>')
-        s.append(f'  {bar(420, y - 10, n, 20, hot)}')
+        s.append(f'  {bar(420, y - 10, n, min(20, 236 / TOP), hot)}')
         s.append(f'  <text x="672" y="{y}" class="sans dim" font-size="15">{escape(what)}</text>')
         if i < len(CLASSES) - 1:
             s.append(f'  <line x1="48" y1="{y + 18}" x2="1152" y2="{y + 18}" stroke="#16242a"/>')
@@ -110,7 +111,7 @@ def mobile():
         s.append(f'  <text x="66" y="{y}" text-anchor="end" class="mono {"acc" if hot else "txt"}" '
                  f'font-size="24" font-weight="700">{n}</text>')
         s.append(f'  <text x="84" y="{y}" class="sans hi" font-size="19" font-weight="{700 if hot else 600}">{escape(name)}</text>')
-        s.append(f'  {bar(84, y + 12, n, 30, hot)}')
+        s.append(f'  {bar(84, y + 12, n, min(30, 360 / TOP), hot)}')
         s.append(f'  <text x="84" y="{y + 44}" class="sans dim" font-size="15">{escape(what)}</text>')
     s.append(f'  <text x="32" y="{h - 30}" class="mono dim" font-size="13">snapshot · {SNAPSHOT.lower()}'
              f'<tspan class="acc"> · </tspan>mostly MCP and agent tools</text>')
