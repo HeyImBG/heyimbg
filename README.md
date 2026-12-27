@@ -15,8 +15,8 @@
 My merged upstream pull requests, sorted by the bug each one fixes.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=8dac5a95">
-  <img src="assets/fixes.svg?v=9d3acbed" width="100%" alt="What I fix, by bug class: config, env and URL parsing 14, rejecting bad input 13, spec and API compatibility 12, wrong requests to external APIs 12, connections and hangs 10, text, Unicode and terminal 8, broken code and wrong math 7, tests, docs and small features 7, data loss and unsafe deletes 5, making errors visible 5, security and permissions 5, CI and dependencies 2.">
+  <source media="(max-width: 600px)" srcset="assets/fixes-mobile.svg?v=19b95072">
+  <img src="assets/fixes.svg?v=eca2ae9b" width="100%" alt="What I fix, by bug class: spec and API compatibility 15, config, env and URL parsing 14, rejecting bad input 13, wrong requests to external APIs 13, connections and hangs 10, text, Unicode and terminal 9, broken code and wrong math 8, tests, docs and small features 8, security and permissions 6, data loss and unsafe deletes 5, making errors visible 5, CI and dependencies 2.">
 </picture>
 
 ### Selected fixes
@@ -25,6 +25,9 @@ My merged upstream pull requests, sorted by the bug each one fixes.
 |---|---|---|
 | [happier](https://github.com/happier-dev/happier) | The hook meant to stop destructive git commands blocked nothing in Claude Code. | [#1153](https://github.com/happier-dev/happier/pull/1153) |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research) | `urlparse` strips tabs and line breaks, so callback URL validation checked a different string than the one used. | [#11311](https://github.com/LearningCircuit/local-deep-research/pull/11311) |
+| [magic-context](https://github.com/cortexkit/magic-context) | Quoted passwords and bare bearer tokens stayed readable in logs. | [#1169](https://github.com/cortexkit/magic-context/pull/1169) |
+| [kubernetes-client/javascript](https://github.com/kubernetes-client/javascript) | Port forwarding failed for a deployment that picks its pods only with match expressions. | [#3224](https://github.com/kubernetes-client/javascript/pull/3224) |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | A limit written as `50MB` was silently read as 50. | [#3194](https://github.com/vercel-labs/skills/pull/3194) |
 | [chunkhound](https://github.com/chunkhound/chunkhound) | An interrupted compaction could replace the real database with an empty one. | [#626](https://github.com/chunkhound/chunkhound/pull/626) |
 | [mcp-redis](https://github.com/redis/mcp-redis) | `REDIS_SSL=True` silently left TLS off. | [#224](https://github.com/redis/mcp-redis/pull/224) |
 | [CoWork-OS](https://github.com/CoWork-OS/CoWork-OS) | A typo in a time filter widened a prune to every session. | [#1060](https://github.com/CoWork-OS/CoWork-OS/pull/1060) |

@@ -8,20 +8,20 @@ repo root: python3 scripts/fix_panel.py
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-SNAPSHOT = "DEC 21 2026"
+SNAPSHOT = "DEC 27 2026"
 # (merged PRs, bug class, what the fixes do)
 CLASSES = [
+    (15, "Spec and API compatibility", "Mocks answer like the real OpenAI, Bedrock, Gemini and MCP"),
     (14, "Config, env and URL parsing", "True, CRLF, IPv6 hosts, slashes and numeric limits read right"),
     (13, "Rejecting bad input", "Malformed requests get a clear 400, not a 500 or a guess"),
-    (12, "Spec and API compatibility", "Mocks answer like the real OpenAI, Bedrock, Gemini and MCP"),
-    (12, "Wrong requests to external APIs", "Filters, args and uploads that were silently wrong now work"),
+    (13, "Wrong requests to external APIs", "Filters, args and uploads that were silently wrong now work"),
     (10, "Connections and hangs", "No waiting forever, no false fallbacks, no orphaned kernels"),
-    (8, "Text, Unicode and terminal", "Accents, emoji, backspaces, captions and non-ASCII git paths"),
-    (7, "Broken code and wrong math", "Missing imports, dead routes, wrong prices and rounding"),
-    (7, "Tests, docs and small features", "Regression tests, refactors, examples and small features"),
+    (9, "Text, Unicode and terminal", "Accents, emoji, backspaces, captions, BOMs and non-ASCII paths"),
+    (8, "Broken code and wrong math", "Missing imports, dead routes, empty lookups, wrong prices"),
+    (8, "Tests, docs and small features", "Regression tests, refactors, examples and small features"),
+    (6, "Security and permissions", "Leaked keys, token file modes, host checks, control chars in URLs"),
     (5, "Data loss and unsafe deletes", "Configs, databases and history no longer get wiped"),
     (5, "Making errors visible", "Real errors surface instead of looking like no results"),
-    (5, "Security and permissions", "Leaked keys, token file modes, host checks, control chars in URLs"),
     (2, "CI and dependencies", "Broken pipelines back to green"),
 ]
 MOST_ACTIVE = "datalayer · aimock · mcp2cli · gitlab-mcp · adloop"
