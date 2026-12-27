@@ -48,16 +48,30 @@ Vulnerabilities reported privately to maintainers, fixed upstream and credited i
 
 ## Projects
 
+<a href="https://github.com/HeyImBG/agent-trap-bench">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/project-trap-mobile.svg?v=97ba8c1a">
+  <img src="assets/project-trap.svg?v=415b6049" width="100%" alt="agent-trap-bench: Benchmark that tests whether AI pentest agents run code their target tells them to run. Harmless payload, closed lab. Open repository.">
+</picture>
+</a>
+
+<a href="https://github.com/HeyImBG/agent-relay">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/project-relay-mobile.svg?v=c9b7df88">
+  <img src="assets/project-relay.svg?v=870bd763" width="100%" alt="agent-relay: Hands a coding task to an AI worker, checks the result with a command, and passes unfinished work to the next worker. Offline demo, no AI account needed. Open repository.">
+</picture>
+</a>
+
 <a href="https://github.com/HeyImBG/cyberpunk-mac-modding">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-cyberpunk-mobile.svg">
-  <img src="assets/project-cyberpunk.svg" width="100%" alt="cyberpunk-mac-modding: guide for porting and running Cyberpunk 2077 mods on macOS, native 2.5.0 and Heroic + GPTK. Written for humans and AI agents. Open repository.">
+  <source media="(max-width: 600px)" srcset="assets/project-cyberpunk-mobile.svg?v=9ccd9de4">
+  <img src="assets/project-cyberpunk.svg?v=d800261b" width="100%" alt="cyberpunk-mac-modding: guide for porting and running Cyberpunk 2077 mods on macOS, native 2.5.0 and Heroic + GPTK. Written for humans and AI agents. Open repository.">
 </picture>
 </a>
 
 <a href="https://github.com/HeyImBG/claude-haiku-prefix">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-haiku-mobile.svg">
-  <img src="assets/project-haiku.svg" width="100%" alt="claude-haiku-prefix: Claude Code mod that sends one turn straight to Haiku when the message starts with h:. Open repository.">
+  <source media="(max-width: 600px)" srcset="assets/project-haiku-mobile.svg?v=a4d26e5f">
+  <img src="assets/project-haiku.svg?v=fccec518" width="100%" alt="claude-haiku-prefix: Claude Code mod that sends one turn straight to Haiku when the message starts with h:. Open repository.">
 </picture>
 </a>

@@ -7,7 +7,7 @@
   <rect width="600" height="320" rx="14" fill="#0b1015"/>
   <rect x="0.5" y="0.5" width="599" height="319" rx="13.5" fill="none" stroke="#1f3038"/>
   <rect x="0" y="0" width="5" height="320" rx="2" fill="#2dd4bf"/>
-  <text x="32" y="44" class="mono" font-size="14" fill="#6b8790" letter-spacing="2">01 / GUIDE</text>
+  <text x="32" y="44" class="mono" font-size="14" fill="#6b8790" letter-spacing="2">03 / GUIDE</text>
   <text x="568" y="44" text-anchor="end" class="mono" font-size="14" fill="#2dd4bf">OPEN ↗</text>
   <text x="32" y="92" class="sans" font-size="34" font-weight="800" fill="#eef5f6">cyberpunk-mac-modding</text>
   <text x="32" y="132" class="sans" font-size="21" fill="#c9d6da">Guide for porting and running</text>
