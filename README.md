@@ -1,12 +1,12 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=e0c393fc">
-  <img src="assets/hero.svg?v=b84eb9d8" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 108 merged pull requests across 43 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=446ce7b0">
+  <img src="assets/hero.svg?v=eedae731" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 109 merged pull requests across 43 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="https://beratgul.dev"><img src="https://img.shields.io/badge/Website-beratgul.dev-0b1015?style=flat-square&logo=googlechrome&logoColor=2dd4bf&labelColor=0b1015" alt="Website"></a>
   <a href="mailto:beratgul.tr@gmail.com"><img src="https://img.shields.io/badge/Email-beratgul.tr%40gmail.com-0b1015?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-108-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-109-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0b1015?style=flat-square&labelColor=0b1015" alt="Pronouns: he/him">
 </p>
 

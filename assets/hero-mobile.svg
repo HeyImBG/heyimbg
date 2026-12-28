@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1170" viewBox="0 0 600 1170" role="img" aria-labelledby="t d">
   <title id="t">Berat Gül: cybersecurity student and open-source contributor</title>
-  <desc id="d">Cybersecurity student at Gebze Technical University. 108 merged pull requests across 43 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
+  <desc id="d">Cybersecurity student at Gebze Technical University. 109 merged pull requests across 43 upstream AI agent and MCP projects. Focus: input validation, unsafe defaults, correctness bugs.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1015"/><stop offset="1" stop-color="#0f1a1f"/>
@@ -45,7 +45,7 @@
 
   <g class="mono">
     <rect x="36" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
-    <text x="58" y="496" font-size="48" font-weight="700" class="acc" id="n-prs">108</text>
+    <text x="58" y="496" font-size="48" font-weight="700" class="acc" id="n-prs">109</text>
     <text x="58" y="526" font-size="14" class="dim" letter-spacing="1">MERGED PRS</text>
     <rect x="308" y="434" width="256" height="112" rx="10" fill="#0d171b" stroke="#1f3038"/>
     <text x="330" y="496" font-size="48" font-weight="700" fill="#eef5f6" id="n-projects">43</text>
@@ -73,64 +73,66 @@
   <!-- chart:start -->
     <g class="mono">
     <text x="36" y="866" font-size="14" class="dim" letter-spacing="2">MERGED PRS / DAY</text>
-    <text x="564" y="866" text-anchor="end" font-size="14" class="dim"><tspan class="acc">108</tspan> total · best day <tspan class="txt">11</tspan></text>
+    <text x="564" y="866" text-anchor="end" font-size="14" class="dim"><tspan class="acc">109</tspan> total · best day <tspan class="txt">11</tspan></text>
     <line x1="36" y1="1065.4" x2="564" y2="1065.4" stroke="#1f3038"/>
-    <rect x="39.5" y="1050.8" width="11.3" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="45.1" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
-    <text x="45.1" y="1087.8" text-anchor="middle" font-size="14" class="dim">Nov 29</text>
-    <rect x="75.9" y="1021.7" width="11.3" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="81.5" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
-    <text x="117.9" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 3</text>
-    <rect x="130.5" y="1050.8" width="11.3" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="136.1" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
-    <rect x="148.7" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="154.3" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <rect x="166.9" y="978.0" width="11.3" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="172.6" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
-    <rect x="185.1" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="190.8" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <text x="190.8" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 7</text>
-    <rect x="203.3" y="978.0" width="11.3" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="209.0" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
-    <rect x="221.5" y="1050.8" width="11.3" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="227.2" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
-    <rect x="239.7" y="1021.7" width="11.3" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="245.4" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
-    <rect x="257.9" y="992.6" width="11.3" height="72.8" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="263.6" y="985.6" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">5</text>
-    <text x="263.6" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 11</text>
-    <rect x="276.1" y="948.9" width="11.3" height="116.5" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="281.8" y="941.9" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">8</text>
-    <rect x="294.4" y="934.3" width="11.3" height="131.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="300.0" y="927.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">9</text>
-    <rect x="312.6" y="919.8" width="11.3" height="145.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="318.2" y="912.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">10</text>
-    <rect x="330.8" y="905.2" width="11.3" height="160.2" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="336.4" y="898.2" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">11</text>
-    <text x="336.4" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 15</text>
-    <rect x="349.0" y="978.0" width="11.3" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="354.6" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
-    <rect x="367.2" y="1021.7" width="11.3" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="372.8" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
-    <rect x="385.4" y="1007.1" width="11.3" height="58.3" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="391.0" y="1000.1" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">4</text>
-    <rect x="403.6" y="948.9" width="11.3" height="116.5" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="409.2" y="941.9" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">8</text>
-    <text x="409.2" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 19</text>
-    <rect x="421.8" y="919.8" width="11.3" height="145.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="427.4" y="912.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">10</text>
-    <rect x="440.0" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="445.7" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <rect x="458.2" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="463.9" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <rect x="476.4" y="1050.8" width="11.3" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="482.1" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
-    <text x="482.1" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 23</text>
-    <rect x="512.8" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="518.5" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <rect x="531.0" y="1036.3" width="11.3" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
-    <text x="536.7" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
-    <text x="554.9" y="1087.8" text-anchor="middle" font-size="14" class="dim">today</text>
+    <rect x="39.3" y="1050.8" width="10.9" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="44.8" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
+    <text x="62.4" y="1087.8" text-anchor="middle" font-size="14" class="dim">Nov 30</text>
+    <rect x="74.5" y="1021.7" width="10.9" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="80.0" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
+    <rect x="127.3" y="1050.8" width="10.9" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="132.8" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
+    <text x="132.8" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 4</text>
+    <rect x="144.9" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="150.4" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="162.5" y="978.0" width="10.9" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="168.0" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
+    <rect x="180.1" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="185.6" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="197.7" y="978.0" width="10.9" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="203.2" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
+    <text x="203.2" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 8</text>
+    <rect x="215.3" y="1050.8" width="10.9" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="220.8" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
+    <rect x="232.9" y="1021.7" width="10.9" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="238.4" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
+    <rect x="250.5" y="992.6" width="10.9" height="72.8" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="256.0" y="985.6" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">5</text>
+    <rect x="268.1" y="948.9" width="10.9" height="116.5" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="273.6" y="941.9" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">8</text>
+    <text x="273.6" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 12</text>
+    <rect x="285.7" y="934.3" width="10.9" height="131.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="291.2" y="927.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">9</text>
+    <rect x="303.3" y="919.8" width="10.9" height="145.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="308.8" y="912.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">10</text>
+    <rect x="320.9" y="905.2" width="10.9" height="160.2" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="326.4" y="898.2" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">11</text>
+    <rect x="338.5" y="978.0" width="10.9" height="87.4" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="344.0" y="971.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">6</text>
+    <text x="344.0" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 16</text>
+    <rect x="356.1" y="1021.7" width="10.9" height="43.7" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="361.6" y="1014.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">3</text>
+    <rect x="373.7" y="1007.1" width="10.9" height="58.3" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="379.2" y="1000.1" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">4</text>
+    <rect x="391.3" y="948.9" width="10.9" height="116.5" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="396.8" y="941.9" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">8</text>
+    <rect x="408.9" y="919.8" width="10.9" height="145.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="414.4" y="912.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">10</text>
+    <text x="414.4" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 20</text>
+    <rect x="426.5" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="432.0" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="444.1" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="449.6" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="461.7" y="1050.8" width="10.9" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="467.2" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
+    <text x="484.8" y="1087.8" text-anchor="middle" font-size="14" class="dim">Dec 24</text>
+    <rect x="496.9" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="502.4" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="514.5" y="1036.3" width="10.9" height="29.1" rx="3.0" fill="#2dd4bf" fill-opacity="0.85"/>
+    <text x="520.0" y="1029.3" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">2</text>
+    <rect x="549.7" y="1050.8" width="10.9" height="14.6" rx="3.0" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-dasharray="4 3"/>
+    <text x="555.2" y="1043.8" text-anchor="middle" font-size="16" font-weight="700" fill="#eef5f6">1</text>
+    <text x="555.2" y="1087.8" text-anchor="middle" font-size="14" class="dim">today</text>
     </g>
     <!-- chart:end -->
 
