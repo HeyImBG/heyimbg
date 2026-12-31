@@ -1,12 +1,12 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=24126691">
-  <img src="assets/hero.svg?v=20b061e7" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 114 merged pull requests across 44 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=528af2ce">
+  <img src="assets/hero.svg?v=a0b47c47" width="100%" alt="Berat Gül. Cybersecurity student at Gebze Technical University and open-source contributor. 115 merged pull requests across 44 upstream AI agent and MCP projects, in Python and TypeScript. Focus: input validation, unsafe defaults, correctness bugs, MCP and agent tooling.">
 </picture>
 
 <p align="center">
   <a href="https://beratgul.dev"><img src="https://img.shields.io/badge/Website-beratgul.dev-0b1015?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI%2BPHBhdGggZmlsbD0iIzAwNTM5YyIgZD0iTTAgMGg2NHY2NEgweiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yNi4yNyAxMlEzMCAxMiAzMi45NiAxMy4yOFEzNS45MiAxNC41NiAzNy42OCAxNi43NVEzOS40NCAxOC45MyAzOS40NCAyMS42NVEzOS40NCAyMy45NSAzOC4wNSAyNS44N1EzNi42NyAyNy43OSAzNC4wNSAyOS4xMlEzOC4yMSAzMC4yOSA0MC41NiAzMy4yNVE0Mi45MSAzNi4yMSA0Mi45MSA0MC4yMVE0Mi45MSA0My42OCA0MS4wOSA0Ni4zNVEzOS4yOCA0OS4wMSAzNi4wOCA1MC41MVEzMi44OCA1MiAyOC42NyA1Mkg5LjA5UTguMjkgNTIgOC4yOSA1MS4yVjQ5LjZROC4yOSA0OC44IDkuMDkgNDguOFExMy4wNCA0OC44IDEzLjA0IDQzLjczVjIwLjI3UTEzLjA0IDE1LjIgOS4wOSAxNS4yUTguMjkgMTUuMiA4LjI5IDE0LjRWMTIuOFE4LjI5IDEyIDkuMDkgMTJaTTI0LjU2IDI4LjExUTI3Ljg3IDI4LjExIDI5LjY1IDI2LjRRMzEuNDQgMjQuNjkgMzEuNDQgMjEuNjVRMzEuNDQgMTguNjEgMjkuNjggMTYuOTFRMjcuOTIgMTUuMiAyNC43NyAxNS4ySDIxLjUyVjI4LjExWk0yNi4zNyA0OC44UTMwLjQzIDQ4LjggMzIuNjcgNDYuNTNRMzQuOTEgNDQuMjcgMzQuOTEgNDAuMjFRMzQuOTEgMzEuODkgMjQuNjEgMzEuODlIMjEuNTJWNDMuNzNRMjEuNTIgNDYuMTkgMjIuNDMgNDcuNDlRMjMuMzMgNDguOCAyNS4wNCA0OC44WiIvPjxjaXJjbGUgY3g9IjUwLjQiIGN5PSI0NyIgcj0iNS4yIiBmaWxsPSIjZWVhNDdmIi8%2BPC9zdmc%2BCg%3D%3D&labelColor=0b1015" alt="Website"></a>
   <a href="mailto:cyber@beratgul.dev"><img src="https://img.shields.io/badge/Email-cyber%40beratgul.dev-0b1015?style=flat-square&logo=icloud&logoColor=2dd4bf&labelColor=0b1015" alt="Email"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-114-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHeyImBG+-user%3AHeyImBG+-repo%3Adorukmemk%2FGTUCYBER+-repo%3Adorukmemk%2FGTU-DPS+-repo%3Aahmedeaygoren%2FNemesIIS-RCE-PoC&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-115-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=0b1015" alt="Merged pull requests"></a>
 </p>
 
 ## What I fix
